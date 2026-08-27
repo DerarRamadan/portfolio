@@ -10,7 +10,7 @@ favicon.svg             # ض serif mark on cream
 assets/                 # section artwork + og-cover.png (1200x630)
 assets/covers/          # project card covers
 cbl-data/               # full-page project screenshots (loaded on demand)
-Drar-Ramadan-CV.pdf     # CV (linked from nav + footer)
+Derar-Ramadan-CV.pdf    # CV (linked from nav + footer)
 CNAME                   # derar.ly
 ```
 
