@@ -27,6 +27,7 @@
 <link rel='preconnect' href='https://fonts.googleapis.com' />
 <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin />
 <link href='https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600;1,700&family=JetBrains+Mono:wght@400;500&display=swap' rel='stylesheet' />
+<link rel='preload' as='image' href='./assets/hero.webp' fetchpriority='high' />
 <style>/*
  * Atelier Zero — canonical landing-page stylesheet.
  *
@@ -3414,7 +3415,7 @@ body.od-locked { overflow: hidden; }
       <span class='annot annot-tr'>Plate Nº 08</span>
       <span class='annot annot-bl coord'>Tripoli · LY</span>
       <span class='annot annot-br'>Engineered in&nbsp;<span style='color:var(--coral);'>Libya</span></span>
-      <img src='./assets/hero.webp' alt='' />
+      <img src='./assets/hero.webp' alt='' fetchpriority='high' decoding='async' />
       <div class='index'>
       <span><span class='n'>01</span>Scope</span>
       <span class='on'><span class='n'>02</span>Architect</span>
@@ -3501,7 +3502,7 @@ body.od-locked { overflow: hidden; }
         </div>
       </div>
       <div class='about-art' data-reveal='right'>
-        <img src='./assets/about.webp' alt='' />
+        <img src='./assets/about.webp' alt='' loading='lazy' decoding='async' />
         <div class='about-side-note'>
           <b></b>
           From ministry<br/>archives to clinic<br/>desktops — systems<br/>designed not to<br/>fail offline.
@@ -3530,7 +3531,7 @@ body.od-locked { overflow: hidden; }
       <div class='capabilities-art' data-reveal='left'>
         <span class='corner tl'></span>
         <span class='corner br'></span>
-        <img src='./assets/capabilities.webp' alt='' />
+        <img src='./assets/capabilities.webp' alt='' loading='lazy' decoding='async' />
         <div class='ribbon'><b>DERAR RAMADAN</b> &nbsp;·&nbsp; CAPABILITIES MATRIX &nbsp;·&nbsp; DR/26</div>
       </div>
       <div class='capabilities-copy' data-reveal>
@@ -3696,20 +3697,20 @@ body.od-locked { overflow: hidden; }
       </article>
 
       <article class='project-card' data-status='preview' data-project='firstgoal' data-reveal>
-        <button class='project-thumb' type='button' data-capture='firstgoal' aria-label='Open full-page capture of First Goal sports analytics'>
+        <button class='project-thumb' type='button' data-capture='firstgoal' aria-label='Open full-page capture of the First Goal company landing page'>
           <span class='thumb-cta'>⤢ Full-page capture</span>
         </button>
         <div class='project-card-head'>
-          <span class='cat-tag'>Real-Time Sports Media</span>
+          <span class='cat-tag'>Sports Company Landing</span>
           <span class='status-badge preview'>Interactive Preview</span>
         </div>
-        <h4 class='project-title'>First Goal Analytics</h4>
-        <p class='project-blurb'>Live scores, match timelines, and standings engineered for concurrent match-day bursts.</p>
+        <h4 class='project-title'>First Goal</h4>
+        <p class='project-blurb'>Company landing page for a sports media brand — brand story, services, and match-day voice in one fast, edge-cached page.</p>
         <ul class='stack-tags' role='list'>
           <li>Vue.js</li><li>Nuxt.js</li><li>Tailwind</li><li>Firebase</li><li>Netlify Fn</li>
         </ul>
         <div class='project-card-foot'>
-          <span class='project-metrics'>90% EDGE CACHE · SWR</span>
+          <span class='project-metrics'>NUXT SSR · EDGE CACHED</span>
           <a class='demo-link' href='https://firstgoal-ly.netlify.app/' target='_blank' rel='noreferrer noopener'>Live demo ↗</a>
         </div>
       </article>
@@ -3776,7 +3777,7 @@ body.od-locked { overflow: hidden; }
         <h4>Scope <span class='arrow-r'>→</span></h4>
         <p>Requirements in Arabic or English. Architecture and data model drafted before a line of code — Zod contracts at every edge.</p>
         <div class='img' data-method-modal='01' data-title='01 Scope: Bilingual Requirements & Data Validation Schemas' data-src='./assets/method-1.webp' title='Click to inspect high-resolution blueprint'>
-          <img src='./assets/method-1.webp' alt='Step 01 Scope' />
+          <img src='./assets/method-1.webp' alt='Step 01 Scope' loading='lazy' decoding='async' />
           <span class='zoom-badge'>⤢ Inspect Blueprint</span>
         </div>
       </div>
@@ -3785,7 +3786,7 @@ body.od-locked { overflow: hidden; }
         <h4>Architect <span class='arrow-r'>→</span></h4>
         <p>Modular Fastify/Bun services, Drizzle ORM schemas, multi-tenant isolation, OAuth2 + JWT security from day one.</p>
         <div class='img' data-method-modal='02' data-title='02 Architect: Modular Fastify Services & Drizzle Schemas' data-src='./assets/method-2.webp' title='Click to inspect high-resolution blueprint'>
-          <img src='./assets/method-2.webp' alt='Step 02 Architect' />
+          <img src='./assets/method-2.webp' alt='Step 02 Architect' loading='lazy' decoding='async' />
           <span class='zoom-badge'>⤢ Inspect Blueprint</span>
         </div>
       </div>
@@ -3794,7 +3795,7 @@ body.od-locked { overflow: hidden; }
         <h4>Build <span class='arrow-r'>→</span></h4>
         <p>React 19 / Vue 3 frontends with full RTL parity, Tauri/Capacitor packaging, GitHub Actions CI and i18n test suites.</p>
         <div class='img' data-method-modal='03' data-title='03 Build: Component Hierarchy & RTL/LTR Mirroring Grid' data-src='./assets/method-3.webp' title='Click to inspect high-resolution blueprint'>
-          <img src='./assets/method-3.webp' alt='Step 03 Build' />
+          <img src='./assets/method-3.webp' alt='Step 03 Build' loading='lazy' decoding='async' />
           <span class='zoom-badge'>⤢ Inspect Blueprint</span>
         </div>
       </div>
@@ -3803,7 +3804,7 @@ body.od-locked { overflow: hidden; }
         <h4>Operate</h4>
         <p>Docker + Coolify zero-touch deploys, SQLite snapshot backups, audit trails — and mentoring the engineers who inherit it.</p>
         <div class='img' data-method-modal='04' data-title='04 Operate: Container Infrastructure & Continuous Deployments' data-src='./assets/method-4.webp' title='Click to inspect high-resolution blueprint'>
-          <img src='./assets/method-4.webp' alt='Step 04 Operate' />
+          <img src='./assets/method-4.webp' alt='Step 04 Operate' loading='lazy' decoding='async' />
           <span class='zoom-badge'>⤢ Inspect Blueprint</span>
         </div>
       </div>
@@ -4381,14 +4382,14 @@ body.od-locked { overflow: hidden; }
       },
       {
         id: 'firstgoal',
-        title: 'First Goal Analytics',
-        cat: 'Real-Time Sports Media',
+        title: 'First Goal',
+        cat: 'Sports Company Landing',
         status: 'preview',
         host: 'firstgoal-ly.netlify.app',
         href: 'https://firstgoal-ly.netlify.app/',
         coverImg: './assets/covers/firstgoal-cover.webp',
         fullImg: './cbl-data/firstgoal-ly.netlify.app/full.webp',
-        blocks: ['nav', 'stats', 'timeline', 'table', 'chart', 'footer']
+        blocks: ['nav', 'hero', 'grid', 'rows', 'footer']
       },
       {
         id: 'coastal',
@@ -4400,6 +4401,7 @@ body.od-locked { overflow: hidden; }
         coverImg: './assets/covers/coastal-cover.webp',
         fullImg: './cbl-data/coastaltrails.netlify.app/hero.webp',
         promoVideo: './cbl-data/coastaltrails.netlify.app/full-promo.mp4',
+        poster: './cbl-data/coastaltrails.netlify.app/full-promo-poster.webp',
         blocks: ['nav', 'map', 'stats', 'rows', 'footer']
       }
     ];
@@ -4780,6 +4782,7 @@ body.od-locked { overflow: hidden; }
       if (p.promoVideo) {
         var video = document.createElement('video');
         video.src = p.promoVideo;
+        if (p.poster) { video.poster = p.poster; }
         video.autoplay = true;
         video.loop = true;
         video.muted = true;
