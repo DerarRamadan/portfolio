@@ -1,0 +1,40 @@
+# derar.ly portfolio — static site, no build step
+# Only this folder's content belongs to the site. Everything below is excluded.
+
+# --- Operating system junk ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Netlify local tooling ---
+.netlify/
+
+# --- Node tooling (only relevant if build tooling is added later) ---
+node_modules/
+package-lock.json.pnpm-debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Environment / secrets (never commit) ---
+.env
+.env.*
+!.env.example
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Temp / cache ---
+.tmp/
+.cache/
+*.tmp
