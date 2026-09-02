@@ -2863,6 +2863,31 @@ footer {
 }
 .flag-actions .btn { padding: 11px 18px; font-size: 13px; }
 
+/* ---------- Intelligence · Applied AI Systems (plate 007) ----------
+ * Same dark band + flagship-card architecture as Section VI — palette
+ * locked to :root tokens, no new typefaces or border languages. Only
+ * the epigraph micro-note and RTL isolation for Latin mono runs are
+ * new. Responsive behavior inherits the flagship-grid breakpoints
+ * (stacks ≤980px, metric wrap ≤640px). */
+.intel-epigraph {
+  margin-top: 26px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  line-height: 1.8;
+  color: rgba(245, 242, 235, 0.62);
+  max-width: 62ch;
+}
+.intel-epigraph b { color: var(--coral); font-weight: 500; }
+/* RTL (Arabic mode) — isolate Latin mono runs (badges, folios, metric
+ * bars) so digits and technical strings keep their internal order while
+ * the surrounding grid mirrors under dir='rtl'. Block-level metric bars
+ * align to the reading edge of the active locale. */
+[dir='rtl'] .flag-kicker,
+[dir='rtl'] .flag-index,
+[dir='rtl'] .flag-metrics { direction: ltr; unicode-bidi: isolate; }
+[dir='rtl'] .flag-metrics { text-align: right; }
+
 /* ---------- modals ---------- */
 .od-modal { position: fixed; inset: 0; z-index: 200; display: none; }
 .od-modal.open { display: block; }
@@ -3414,6 +3439,7 @@ body.od-locked { overflow: hidden; }
           <li><a href='#agents'>Capabilities<span class='num'>04</span></a></li>
           <li><a href='#labs'>Projects<span class='num'>06</span></a></li>
           <li><a href='#method'>Method<span class='num'>04</span></a></li>
+          <li><a href='#intelligence'>Intelligence<span class='num'>02</span></a></li>
           <li><a href='https://github.com/DerarRamadan' target='_blank' rel='noreferrer noopener'>GitHub</a></li>
           <li><a href='#contact'>Contact</a></li>
       </ul>
@@ -3435,7 +3461,8 @@ body.od-locked { overflow: hidden; }
           <li><a href='#labs'>Projects<span class='num'>06</span></a></li>
           <li><a href='#method'>Method<span class='num'>04</span></a></li>
           <li><a href='https://github.com/DerarRamadan' target='_blank' rel='noreferrer noopener'>GitHub<span class='num'>↗</span></a></li>
-          <li><a href='#contact'>Contact<span class='num'>08</span></a></li>
+          <li><a href='#intelligence'>Intelligence<span class='num'>02</span></a></li>
+          <li><a href='#contact'>Contact<span class='num'>09</span></a></li>
         </ul>
         <div class='nav-drawer-ctas'>
           <a class='nav-cta ghost' href='Derar-Ramadan-CV.pdf'>Download CV</a>
@@ -3455,12 +3482,12 @@ body.od-locked { overflow: hidden; }
         <span class='dot-mark'>•</span>
         <span>Derar Ramadan / Volume 01</span>
       </span>
-      <span>001 / 008</span>
+      <span>001 / 009</span>
     </div>
   </div>
   <div class='container hero-grid'>
     <div class='hero-copy'>
-      <span class='label' data-reveal>Senior Full-Stack & Cross-Platform Engineer <span class='ix'>· Nº 01</span></span>
+      <span class='label' data-reveal>Principal Systems Architect · Distributed Platforms &amp; Machine Sight <span class='ix'>· Nº 01</span></span>
       <h1 class='display' data-reveal>Full-stack engineering with <em>rigor,</em> range, and <em>machine vision</em><span class='dot'>.</span></h1>
       <p class='lead' data-reveal>Head of a programming department at Libya's Ministry of Agriculture and lead engineer at Asas Al-Mateen — architecting multi-tenant web platforms, Rust/Tauri desktop suites, and cross-platform mobile apps. Active M.Sc. AI researcher (ranked 1st in the entrance exam) in Vision-First RAG and Optical Context Compression.</p>
       <div class='hero-actions' data-reveal>
@@ -3498,7 +3525,7 @@ body.od-locked { overflow: hidden; }
       <span class='corner bl'></span>
       <span class='corner br'></span>
       <span class='annot annot-tl coord'>FIG. 01 / DR-26</span>
-      <span class='annot annot-tr'>Plate Nº 08</span>
+      <span class='annot annot-tr'>Plate Nº 09</span>
       <span class='annot annot-bl coord'>Tripoli · LY</span>
       <span class='annot annot-br'>Engineered in&nbsp;<span style='color:var(--coral);'>Libya</span></span>
       <img src='./assets/hero.webp' alt='' fetchpriority='high' decoding='async' />
@@ -3567,7 +3594,7 @@ body.od-locked { overflow: hidden; }
       <span class='dot-mark'>•</span>
       <span>Derar Ramadan / Volume 01</span>
     </span>
-    <span>002 / 008</span>
+    <span>002 / 009</span>
   </div>
     <div class='about-grid'>
       <div class='about-copy' data-reveal>
@@ -3611,7 +3638,7 @@ body.od-locked { overflow: hidden; }
       <span class='dot-mark'>•</span>
       <span>4 disciplines / 1 loop</span>
     </span>
-    <span>003 / 008</span>
+    <span>003 / 009</span>
   </div>
     <div class='capabilities-grid'>
       <div class='capabilities-art' data-reveal='left'>
@@ -3684,7 +3711,7 @@ body.od-locked { overflow: hidden; }
       <span class='dot-mark'>•</span>
       <span>06 deployments · production &amp; preview</span>
     </span>
-    <span>004 / 008</span>
+    <span>004 / 009</span>
   </div>
     <div class='labs-head'>
       <div data-reveal>
@@ -3839,7 +3866,7 @@ body.od-locked { overflow: hidden; }
       <span class='dot-mark'>•</span>
       <span>04 stages, iterative</span>
     </span>
-    <span>005 / 008</span>
+    <span>005 / 009</span>
   </div>
     <div class='method-head'>
       <div data-reveal>
@@ -3988,7 +4015,7 @@ body.od-locked { overflow: hidden; }
         <span style='color:var(--coral);'>•</span>
         <span>02 monorepos · Rust &amp; Bun</span>
       </span>
-      <span>006 / 008</span>
+      <span>006 / 009</span>
     </div>
     <div class='work-copy flagship-copy' data-reveal>
       <span class='label'>Selected work <span class='ix'>· Nº 06</span></span>
@@ -4047,20 +4074,89 @@ body.od-locked { overflow: hidden; }
   </div>
 </section>
 
+<section class='tight intel' id='intelligence' data-od-id='intelligence'>
+  <div class='work'>
+    <div class='work-rule'>
+      <span class='roman'>VII.</span>
+      <span style='display:inline-flex;gap:24px;'>
+        <span>Intelligence · Applied AI Systems</span>
+        <span style='color:var(--coral);'>•</span>
+        <span>Derar Ramadan / Volume 01</span>
+      </span>
+      <span>007 / 009</span>
+    </div>
+    <div class='work-copy flagship-copy' data-reveal>
+      <span class='label'>Applied intelligence <span class='ix'>· Nº 07</span></span>
+      <h2>Machine sight, <em>high-dimensional signal benchmarks,</em> and sovereign local inference<span class='dot'>.</span></h2>
+      <p class='intel-epigraph'>Est. MMXXIV · From optical context compression to cross-domain bioacoustics — <b>rigorous evaluations over raw heuristics.</b></p>
+      <a class='work-link' href='https://github.com/DerarRamadan' target='_blank' rel='noreferrer noopener'>Research artifacts on GitHub</a>
+    </div>
+    <div class='flagship-grid'>
+
+      <article class='flagship-card' data-reveal>
+        <div class='flag-head'>
+          <span class='flag-kicker'>Intelligence 01 · Research to Production</span>
+          <span class='flag-index'>PYTORCH &amp; CHROMADB</span>
+        </div>
+        <h3 class='flag-title'>Sovereign Vision-First RAG &amp; Optical Context Compression<span class='flag-sub'>Multi-modal document understanding pipeline resolving context-window bloat on dense government and financial records</span></h3>
+        <p class='flag-desc'>Zero-cloud retrieval stack that reads dense documents the way models actually consume them — layout preserved, tokens compressed, every stage scored.</p>
+        <ul class='flag-highlights'>
+          <li><div><b>Optical Context Compression</b><span>DeepSeek-OCR hybrid pipeline preserving tabular, spatial, and multi-column hierarchies while eliminating 90–95% of prompt token bloat.</span></div></li>
+          <li><div><b>Sovereign Local Inference</b><span>Zero-cloud footprint; 4/8-bit quantized PyTorch execution (RTX 4060 / Ollama runtime) preventing external API data leaks.</span></div></li>
+          <li><div><b>Automated Evaluation Judge</b><span>Systematic validation harness pairing Gemma 3n, ChromaDB vector indexing, and Sentence-BERT semantic similarity scoring.</span></div></li>
+          <li><div><b>Deterministic Benchmarking</b><span>Validated across 30+ dense arXiv technical documents against standard OCR baselines.</span></div></li>
+        </ul>
+        <div class='flag-metrics'>95% TOKEN REDUCTION · 70% INFERENCE COST COMPRESSION · ZERO-CLOUD RUNTIME</div>
+        <div class='flag-actions'>
+          <a class='btn btn-primary' href='https://github.com/DerarRamadan' target='_blank' rel='noreferrer noopener'>
+            Read the research notes
+            <span class='arrow'><svg viewBox='0 0 24 24'><path d='M5 19L19 5M19 5H8M19 5v11'/></svg></span>
+          </a>
+          <span class='flag-private'>M.Sc. research · Evaluation harness on request</span>
+        </div>
+      </article>
+
+      <article class='flagship-card' data-reveal>
+        <div class='flag-head'>
+          <span class='flag-kicker'>Intelligence 02 · Applied ML Benchmark</span>
+          <span class='flag-index'>DOCKER &amp; PYTHON</span>
+        </div>
+        <h3 class='flag-title'>Cross-Domain Bioacoustic ML &amp; Signal Benchmark Engine<span class='flag-sub'>Matrix evaluation framework resolving extreme class collapse (57:1 imbalance) across 37 acoustic species with cross-domain validation</span></h3>
+        <p class='flag-desc'>Thirty-six architecture permutations scored under extreme class imbalance — then the entire pipeline rebuilt on a second dataset to prove it generalizes.</p>
+        <ul class='flag-highlights'>
+          <li><div><b>Automated Signal Pipeline</b><span>Audio ingestion suite running noise cancellation, bandpass filtering, and 3-second window segmentation to extract 126 spectral &amp; MFCC features.</span></div></li>
+          <li><div><b>Architectural Matrix</b><span>36 experimental permutations combining Deep Learning (MLP, CNN, LSTM) and classical ensembles (XGBoost, Random Forest, SVM).</span></div></li>
+          <li><div><b>Imbalance Mitigation</b><span>Comparative evaluation across SMOTE, Generative Adversarial Networks (GANs), and Hybrid Focal Loss reweighting.</span></div></li>
+          <li><div><b>Cross-Domain External Validation</b><span>Validated generalizability by replicating the complete pipeline from WHOI Marine Acoustics to BirdCLEF datasets.</span></div></li>
+        </ul>
+        <div class='flag-metrics'>0.89 F1-SCORE · 0.86 SPEARMAN CORRELATION · 57:1 IMBALANCE SOLVED</div>
+        <div class='flag-actions'>
+          <a class='btn btn-primary' href='https://github.com/DerarRamadan' target='_blank' rel='noreferrer noopener'>
+            View the benchmark matrix
+            <span class='arrow'><svg viewBox='0 0 24 24'><path d='M5 19L19 5M19 5H8M19 5v11'/></svg></span>
+          </a>
+          <span class='flag-private'>Benchmark engine · Replication pack on request</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
 <section class='testimonial' data-od-id='testimonial'>
   <div class='container'>
     <div class='sec-rule'>
-    <span class='roman'>VII.</span>
+    <span class='roman'>VIII.</span>
     <span class='meta-grp'>
       <span>Statement / Lineage</span>
       <span class='dot-mark'>•</span>
       <span>Institutions & instruments</span>
     </span>
-    <span>007 / 008</span>
+    <span>008 / 009</span>
   </div>
     <div class='testimonial-grid'>
       <div class='testimonial-copy' data-reveal>
-        <span class='label'>Statement <span class='ix'>· Nº 06</span></span>
+        <span class='label'>Statement <span class='ix'>· Nº 08</span></span>
         <h2 style='margin-top:30px;'>&ldquo;Where I work, the connection drops — so the software can&rsquo;t. Ministries and clinics keep running on <em>local Rust binaries,</em> in <em>Arabic and English,</em> cloud or no cloud.&rdquo;</h2>
         <div class='author'>
           <span class='avatar'>ض</span>
@@ -4145,7 +4241,7 @@ body.od-locked { overflow: hidden; }
             <path d='M20 80v90M180 80v90' stroke='#8C857B' stroke-width='1' stroke-dasharray='2 2'/>
             <path d='M15 125h10M175 125h10' stroke='#8C857B' stroke-width='1'/>
           </svg>
-          <span class='plate-title' style='margin-top:8px;'>FIG. 07 · ARCHITECTURAL RESILIENCE (ZERO-CLOUD RUST)</span>
+          <span class='plate-title' style='margin-top:8px;'>FIG. 08 · ARCHITECTURAL RESILIENCE (ZERO-CLOUD RUST)</span>
         </div>
       </div>
     </div>
@@ -4155,17 +4251,17 @@ body.od-locked { overflow: hidden; }
 <section class='cta' id='contact' data-od-id='cta'>
   <div class='container'>
     <div class='sec-rule'>
-    <span class='roman'>VIII.</span>
-    <span class='meta-grp'>
+    <span class='roman'>IX.</span>
+      <span class='meta-grp'>
       <span>Contact / Conversation</span>
       <span class='dot-mark'>•</span>
       <span>Three ways to reach me</span>
     </span>
-    <span>008 / 008</span>
+    <span>009 / 009</span>
   </div>
     <div class='cta-grid'>
       <div data-reveal>
-        <span class='label'>Start a conversation <span class='ix'>· Nº 07</span></span>
+        <span class='label'>Start a conversation <span class='ix'>· Nº 09</span></span>
         <h2 class='display'>Let's build something that <em>still works</em> when everything else <em>doesn't</em><span class='dot'>.</span></h2>
         <p class='lead'>Available for remote full-stack, cross-platform, and AI-integration work — or a good conversation about retrieval, Rust, or RTL. Replies in Arabic or English.</p>
         <div class='cta-actions'>
@@ -4214,9 +4310,9 @@ body.od-locked { overflow: hidden; }
             <circle cx='25' cy='100' r='3' fill='#1E1E1E'/>
             <circle cx='175' cy='100' r='3' fill='#1E1E1E'/>
           </svg>
-          <span class='plate-title' style='margin-top:8px;'>FIG. 08 · MMXXVI / ASTROLABE & PRISM</span>
+          <span class='plate-title' style='margin-top:8px;'>FIG. 09 · MMXXVI / ASTROLABE & PRISM</span>
         </div>
-        <div class='index'>Nº 08</div>
+        <div class='index'>Nº 09</div>
         <div class='ribbon'>DERAR RAMADAN &nbsp;·&nbsp; FIN.</div>
       </div>
     </div>
@@ -4240,6 +4336,7 @@ body.od-locked { overflow: hidden; }
         <li><a href='#agents'>Capabilities</a></li>
         <li><a href='#labs'>Projects</a></li>
         <li><a href='#method'>Method</a></li>
+        <li><a href='#intelligence'>Intelligence</a></li>
         <li><a href='#contact'>Contact</a></li>
     </ul>
   </div>
@@ -4250,6 +4347,7 @@ body.od-locked { overflow: hidden; }
         <li><a href='https://github.com/DerarRamadan' target='_blank' rel='noreferrer noopener'>Sink Medical Suite</a></li>
         <li><a href='https://github.com/DerarRamadan' target='_blank' rel='noreferrer noopener'>Delivery Monorepo</a></li>
         <li><a href='https://github.com/DerarRamadan' target='_blank' rel='noreferrer noopener'>Vision-First RAG</a></li>
+        <li><a href='https://github.com/DerarRamadan' target='_blank' rel='noreferrer noopener'>Bioacoustic Signal Engine</a></li>
     </ul>
   </div>
       <div class='foot-col'>
